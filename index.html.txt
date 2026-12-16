@@ -1,0 +1,1390 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>২ নং গৌরারং ইউনিয়ন প্রবাসী কল্যাণ সংস্থা | সুনামগঞ্জ সদর</title>
+    <!-- Google Fonts: Hind Siliguri & Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        :root {
+            --primary: #065f46;       /* গাঢ় সবুজ (Emerald Green) */
+            --primary-light: #10b981; /* উজ্জ্বল সবুজ */
+            --accent: #d97706;        /* সোনালি অ্যাকসেন্ট */
+            --bg-light: #f8fafc;
+            --text-dark: #1e293b;
+            --text-muted: #64748b;
+            --white: #ffffff;
+            --shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.08);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Hind Siliguri', 'Inter', sans-serif;
+            background-color: var(--bg-light);
+            color: var(--text-dark);
+            line-height: 1.6;
+        }
+
+        /* ================= TOP BAR ================= */
+        .top-bar {
+            background-color: #022c22;
+            color: #ecfdf5;
+            padding: 8px 5%;
+            font-size: 14px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .top-bar-left, .top-bar-right {
+            display: flex;
+            align-items: center;
+            gap: 18px;
+            flex-wrap: wrap;
+        }
+
+        .top-bar a {
+            color: #ecfdf5;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            transition: 0.3s;
+        }
+
+        .top-bar a:hover {
+            color: #34d399;
+        }
+
+        .whatsapp-badge {
+            background-color: #25d366;
+            color: #ffffff !important;
+            padding: 3px 10px;
+            border-radius: 20px;
+            font-weight: 600;
+            font-size: 13px;
+        }
+
+        /* ================= NAVBAR ================= */
+        header {
+            background: var(--white);
+            box-shadow: 0 2px 15px rgba(0,0,0,0.06);
+            position: sticky;
+            top: 0;
+            z-index: 999;
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 14px 5%;
+            max-width: 1400px;
+            margin: auto;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            text-decoration: none;
+        }
+
+        .logo-icon {
+            width: 46px;
+            height: 46px;
+            background: linear-gradient(135deg, var(--primary), var(--primary-light));
+            color: var(--white);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 22px;
+        }
+
+        .logo-text h1 {
+            font-size: 18px;
+            color: var(--primary);
+            line-height: 1.2;
+            font-weight: 700;
+        }
+
+        .logo-text span {
+            font-size: 12px;
+            color: var(--text-muted);
+            display: block;
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 18px;
+            align-items: center;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--text-dark);
+            font-weight: 600;
+            font-size: 15px;
+            transition: 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: var(--primary);
+        }
+
+        .nav-notice-btn {
+            background: #fef3c7;
+            color: #92400e !important;
+            padding: 6px 14px;
+            border-radius: 8px;
+            border: 1px solid #fcd34d;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .nav-notice-btn:hover {
+            background: #fde68a;
+        }
+
+        .nav-btn {
+            background: var(--primary);
+            color: var(--white) !important;
+            padding: 8px 18px;
+            border-radius: 8px;
+        }
+
+        .nav-btn:hover {
+            background: #047857;
+        }
+
+        .menu-toggle {
+            display: none;
+            font-size: 24px;
+            cursor: pointer;
+            color: var(--primary);
+        }
+
+        /* ================= HERO SECTION ================= */
+        .hero {
+            background: linear-gradient(135deg, rgba(6, 95, 70, 0.94), rgba(2, 44, 34, 0.92)),
+                        url('https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1600&q=80') center/cover;
+            color: var(--white);
+            padding: 80px 5%;
+            text-align: center;
+        }
+
+        .hero-content {
+            max-width: 850px;
+            margin: auto;
+        }
+
+        .hero-badge {
+            display: inline-block;
+            background: rgba(255, 255, 255, 0.15);
+            padding: 6px 16px;
+            border-radius: 30px;
+            font-size: 14px;
+            margin-bottom: 16px;
+            border: 1px solid rgba(255,255,255,0.25);
+        }
+
+        .hero h2 {
+            font-size: 36px;
+            font-weight: 700;
+            margin-bottom: 15px;
+            line-height: 1.3;
+        }
+
+        .hero p {
+            font-size: 17px;
+            color: #d1fae5;
+            margin-bottom: 30px;
+        }
+
+        .hero-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            padding: 13px 28px;
+            border-radius: 10px;
+            font-size: 16px;
+            font-weight: 600;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            transition: 0.3s;
+            cursor: pointer;
+            border: none;
+        }
+
+        .btn-primary {
+            background: var(--primary-light);
+            color: var(--white);
+        }
+
+        .btn-primary:hover {
+            background: #059669;
+            transform: translateY(-2px);
+        }
+
+        .btn-outline {
+            background: var(--white);
+            color: var(--primary);
+        }
+
+        .btn-outline:hover {
+            background: #ecfdf5;
+            transform: translateY(-2px);
+        }
+
+        /* ================= CONTAINER & SECTION HEADERS ================= */
+        .container {
+            max-width: 1280px;
+            margin: auto;
+            padding: 65px 5%;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 45px;
+        }
+
+        .section-header h3 {
+            font-size: 28px;
+            color: var(--primary);
+            margin-bottom: 8px;
+        }
+
+        .section-header p {
+            color: var(--text-muted);
+            font-size: 16px;
+        }
+
+        /* ================= FINANCIAL CARDS ================= */
+        .finance-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+            gap: 24px;
+            margin-top: -40px;
+            position: relative;
+            z-index: 10;
+        }
+
+        .finance-card {
+            background: var(--white);
+            padding: 28px;
+            border-radius: 16px;
+            box-shadow: var(--shadow);
+            border-top: 5px solid var(--primary);
+            transition: 0.3s;
+        }
+
+        .finance-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .finance-card.expense { border-top-color: #dc2626; }
+        .finance-card.savings { border-top-color: var(--accent); }
+
+        .finance-top {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 14px;
+        }
+
+        .finance-top span {
+            font-weight: 600;
+            color: var(--text-muted);
+            font-size: 16px;
+        }
+
+        .finance-icon {
+            width: 44px;
+            height: 44px;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 20px;
+            background: #ecfdf5;
+            color: var(--primary);
+        }
+
+        .finance-card.expense .finance-icon { background: #fef2f2; color: #dc2626; }
+        .finance-card.savings .finance-icon { background: #fffbeb; color: var(--accent); }
+
+        .finance-amount {
+            font-size: 30px;
+            font-weight: 700;
+            color: var(--text-dark);
+            margin-bottom: 6px;
+        }
+
+        .finance-note {
+            font-size: 14px;
+            color: var(--text-muted);
+        }
+
+        /* ================= NOTICE BOARD SECTION ================= */
+        .notice-board-wrapper {
+            background: var(--white);
+            border-radius: 18px;
+            box-shadow: var(--shadow);
+            border: 1px solid #e2e8f0;
+            overflow: hidden;
+        }
+
+        .notice-board-header {
+            background: linear-gradient(135deg, var(--primary), #047857);
+            color: var(--white);
+            padding: 20px 28px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .notice-board-header h3 {
+            font-size: 22px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .notice-live-badge {
+            background: rgba(255, 255, 255, 0.2);
+            padding: 4px 14px;
+            border-radius: 20px;
+            font-size: 13px;
+            font-weight: 600;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .pulse-dot {
+            width: 8px;
+            height: 8px;
+            background: #fde047;
+            border-radius: 50%;
+            display: inline-block;
+            animation: pulse 1.5s infinite;
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(0.95); opacity: 1; }
+            50% { transform: scale(1.4); opacity: 0.5; }
+            100% { transform: scale(0.95); opacity: 1; }
+        }
+
+        .notice-list {
+            padding: 24px 28px;
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+
+        .notice-item {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 20px;
+            padding: 18px 20px;
+            background: #f8fafc;
+            border-radius: 12px;
+            border-left: 5px solid var(--primary);
+            transition: 0.25s;
+            flex-wrap: wrap;
+        }
+
+        .notice-item:hover {
+            background: #ecfdf5;
+            transform: translateX(4px);
+        }
+
+        .notice-item.urgent {
+            border-left-color: #dc2626;
+        }
+
+        .notice-item.meeting {
+            border-left-color: var(--accent);
+        }
+
+        .notice-left {
+            display: flex;
+            align-items: flex-start;
+            gap: 16px;
+            flex: 1;
+            min-width: 260px;
+        }
+
+        .notice-date-box {
+            background: var(--white);
+            border: 1px solid #cbd5e1;
+            border-radius: 10px;
+            padding: 8px 14px;
+            text-align: center;
+            min-width: 85px;
+        }
+
+        .notice-date-box .day {
+            font-size: 18px;
+            font-weight: 700;
+            color: var(--primary);
+            display: block;
+            line-height: 1.2;
+        }
+
+        .notice-date-box .month {
+            font-size: 12px;
+            color: var(--text-muted);
+            font-weight: 600;
+        }
+
+        .notice-tag {
+            display: inline-block;
+            font-size: 12px;
+            font-weight: 700;
+            padding: 2px 10px;
+            border-radius: 12px;
+            margin-bottom: 5px;
+            background: #dcfce7;
+            color: #166534;
+        }
+
+        .notice-item.urgent .notice-tag {
+            background: #fee2e2;
+            color: #991b1b;
+        }
+
+        .notice-item.meeting .notice-tag {
+            background: #fef3c7;
+            color: #92400e;
+        }
+
+        .notice-info h4 {
+            font-size: 18px;
+            color: var(--text-dark);
+            margin-bottom: 4px;
+        }
+
+        .notice-info p {
+            font-size: 14px;
+            color: var(--text-muted);
+        }
+
+        .notice-read-btn {
+            background: var(--white);
+            color: var(--primary);
+            border: 1px solid var(--primary);
+            padding: 8px 16px;
+            border-radius: 8px;
+            font-size: 14px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: 0.2s;
+            font-family: inherit;
+            white-space: nowrap;
+        }
+
+        .notice-read-btn:hover {
+            background: var(--primary);
+            color: var(--white);
+        }
+
+        /* ================= GOOGLE FORM ACTION CARDS ================= */
+        .forms-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 28px;
+        }
+
+        .form-box {
+            background: var(--white);
+            padding: 32px;
+            border-radius: 16px;
+            box-shadow: var(--shadow);
+            border: 1px solid #e2e8f0;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .form-box h4 {
+            font-size: 22px;
+            color: var(--primary);
+            margin-bottom: 12px;
+        }
+
+        .form-box p {
+            color: var(--text-muted);
+            margin-bottom: 20px;
+            font-size: 15px;
+        }
+
+        .form-box ul {
+            margin-bottom: 24px;
+            padding-left: 20px;
+            color: var(--text-dark);
+            font-size: 15px;
+        }
+
+        .form-box ul li {
+            margin-bottom: 6px;
+        }
+
+        /* ================= COMMITTEE & ADVISORS ================= */
+        .tabs-nav {
+            display: flex;
+            justify-content: center;
+            gap: 12px;
+            margin-bottom: 30px;
+            flex-wrap: wrap;
+        }
+
+        .tab-btn {
+            padding: 10px 22px;
+            border-radius: 30px;
+            border: 2px solid var(--primary);
+            background: transparent;
+            color: var(--primary);
+            font-weight: 600;
+            font-size: 15px;
+            cursor: pointer;
+            transition: 0.3s;
+            font-family: inherit;
+        }
+
+        .tab-btn.active, .tab-btn:hover {
+            background: var(--primary);
+            color: var(--white);
+        }
+
+        .committee-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+            gap: 20px;
+        }
+
+        .person-card {
+            background: var(--white);
+            padding: 22px;
+            border-radius: 14px;
+            box-shadow: var(--shadow);
+            text-align: center;
+            border-bottom: 4px solid var(--primary-light);
+        }
+
+        .avatar {
+            width: 68px;
+            height: 68px;
+            background: #ecfdf5;
+            color: var(--primary);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 26px;
+            margin: 0 auto 14px;
+            font-weight: 700;
+        }
+
+        .role-badge {
+            display: inline-block;
+            background: #fef3c7;
+            color: #92400e;
+            padding: 3px 12px;
+            border-radius: 20px;
+            font-size: 13px;
+            font-weight: 600;
+            margin-bottom: 8px;
+        }
+
+        .person-card h5 {
+            font-size: 18px;
+            color: var(--text-dark);
+            margin-bottom: 4px;
+        }
+
+        .person-meta {
+            font-size: 14px;
+            color: var(--text-muted);
+        }
+
+        /* ================= VILLAGE DIRECTORY ================= */
+        .village-controls {
+            display: flex;
+            gap: 15px;
+            margin-bottom: 25px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .village-select, .search-input {
+            padding: 12px 18px;
+            border-radius: 10px;
+            border: 1px solid #cbd5e1;
+            font-size: 15px;
+            font-family: inherit;
+            min-width: 260px;
+            background: var(--white);
+        }
+
+        .village-pills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            justify-content: center;
+            margin-bottom: 30px;
+            max-height: 220px;
+            overflow-y: auto;
+            padding: 12px;
+            background: var(--white);
+            border-radius: 12px;
+            border: 1px solid #e2e8f0;
+        }
+
+        .village-pill {
+            padding: 6px 14px;
+            border-radius: 20px;
+            border: 1px solid #cbd5e1;
+            background: #f8fafc;
+            font-size: 13px;
+            cursor: pointer;
+            transition: 0.2s;
+            font-family: inherit;
+        }
+
+        .village-pill.active, .village-pill:hover {
+            background: var(--primary);
+            color: var(--white);
+            border-color: var(--primary);
+        }
+
+        .village-summary-bar {
+            background: #ecfdf5;
+            border-left: 5px solid var(--primary);
+            padding: 15px 20px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .member-table-wrap {
+            background: var(--white);
+            border-radius: 14px;
+            box-shadow: var(--shadow);
+            overflow-x: auto;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            text-align: left;
+        }
+
+        th, td {
+            padding: 14px 18px;
+            border-bottom: 1px solid #e2e8f0;
+            font-size: 15px;
+        }
+
+        th {
+            background: var(--primary);
+            color: var(--white);
+            font-weight: 600;
+        }
+
+        tr:hover {
+            background: #f8fafc;
+        }
+
+        /* ================= POPUP MODAL ================= */
+        .modal-overlay {
+            position: fixed;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.65);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 2000;
+            padding: 20px;
+        }
+
+        .modal-box {
+            background: var(--white);
+            max-width: 520px;
+            width: 100%;
+            border-radius: 18px;
+            padding: 30px;
+            position: relative;
+            text-align: center;
+            box-shadow: 0 25px 50px rgba(0,0,0,0.25);
+            animation: popIn 0.3s ease;
+        }
+
+        @keyframes popIn {
+            from { transform: scale(0.9); opacity: 0; }
+            to { transform: scale(1); opacity: 1; }
+        }
+
+        .close-modal {
+            position: absolute;
+            top: 14px;
+            right: 18px;
+            font-size: 24px;
+            cursor: pointer;
+            color: var(--text-muted);
+            background: none;
+            border: none;
+        }
+
+        /* ================= FLOATING WHATSAPP ================= */
+        .floating-wa {
+            position: fixed;
+            bottom: 24px;
+            right: 24px;
+            background: #25d366;
+            color: var(--white);
+            width: 58px;
+            height: 58px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 30px;
+            box-shadow: 0 8px 20px rgba(37, 211, 102, 0.4);
+            z-index: 1500;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        .floating-wa:hover {
+            transform: scale(1.1);
+        }
+
+        /* ================= FOOTER ================= */
+        footer {
+            background: #022c22;
+            color: #d1fae5;
+            padding: 50px 5% 25px;
+        }
+
+        .footer-grid {
+            max-width: 1280px;
+            margin: auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-bottom: 35px;
+        }
+
+        .footer-grid h4 {
+            color: var(--white);
+            margin-bottom: 14px;
+            font-size: 18px;
+        }
+
+        .footer-grid a {
+            color: #a7f3d0;
+            text-decoration: none;
+            display: block;
+            margin-bottom: 8px;
+            font-size: 14px;
+        }
+
+        .footer-bottom {
+            text-align: center;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            padding-top: 20px;
+            font-size: 14px;
+        }
+
+        /* ================= RESPONSIVE ================= */
+        @media (max-width: 1024px) {
+            .nav-links {
+                display: none;
+                flex-direction: column;
+                position: absolute;
+                top: 74px;
+                left: 0;
+                width: 100%;
+                background: var(--white);
+                padding: 20px;
+                box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+            }
+            .nav-links.show { display: flex; }
+            .menu-toggle { display: block; }
+            .hero h2 { font-size: 26px; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ================= জরুরি নোটিশ পপআপ (Popup) ================= -->
+    <div class="modal-overlay" id="welcomePopup">
+        <div class="modal-box">
+            <button class="close-modal" onclick="closePopup()">&times;</button>
+            <div style="font-size: 42px; color: var(--primary); margin-bottom: 10px;">
+                <i class="fa-solid fa-hand-holding-heart"></i>
+            </div>
+            <h3 style="color: var(--primary); margin-bottom: 10px;">আসসালামু আলাইকুম! স্বাগতম</h3>
+            <p style="color: var(--text-muted); margin-bottom: 18px; font-size: 15px;">
+                <strong>২ নং গৌরারং ইউনিয়ন প্রবাসী কল্যাণ সংস্থা</strong>-এর অফিসিয়াল ওয়েবসাইটে আপনাকে স্বাগতম। প্রবাসী সদস্য নিবন্ধন এবং প্রবাসফেরত ভাইদের পুনর্বাসন সহায়তার আবেদন কার্যক্রম চলমান রয়েছে।
+            </p>
+            <div style="display: flex; gap: 10px; justify-content: center; flex-wrap: wrap;">
+                <a href="#notice-board" onclick="closePopup()" class="btn" style="background: var(--accent); color: white; padding: 10px 20px; font-size: 14px;"><i class="fa-solid fa-bullhorn"></i> জরুরি নোটিশ দেখুন</a>
+                <a href="#forms-section" onclick="closePopup()" class="btn btn-primary" style="padding: 10px 20px; font-size: 14px;">আবেদন ও নিবন্ধন ফর্ম</a>
+                <button onclick="closePopup()" class="btn" style="background: #e2e8f0; padding: 10px 20px; font-size: 14px;">বন্ধ করুন</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ================= নোটিশ বিস্তারিত পড়ার পপআপ (Notice Detail Modal) ================= -->
+    <div class="modal-overlay" id="noticeDetailModal" style="display: none;">
+        <div class="modal-box" style="text-align: left;">
+            <button class="close-modal" onclick="closeNoticeModal()">&times;</button>
+            <span id="modalNoticeTag" class="notice-tag" style="margin-bottom: 10px;">বিজ্ঞপ্তি</span>
+            <h3 id="modalNoticeTitle" style="color: var(--primary); margin-bottom: 8px; font-size: 22px;"></h3>
+            <p id="modalNoticeDate" style="color: var(--text-muted); font-size: 13px; margin-bottom: 16px; border-bottom: 1px solid #e2e8f0; padding-bottom: 10px;"></p>
+            <p id="modalNoticeBody" style="color: var(--text-dark); font-size: 15px; line-height: 1.7; margin-bottom: 22px; white-space: pre-line;"></p>
+            <div style="text-align: right;">
+                <button onclick="closeNoticeModal()" class="btn btn-primary" style="padding: 9px 22px; font-size: 14px;">বন্ধ করুন</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ================= TOP BAR (WhatsApp & Email) ================= -->
+    <div class="top-bar">
+        <div class="top-bar-left">
+            <a href="https://wa.me/8801700000000?text=আসসালামু%20আলাইকুম,%20গৌরারং%20ইউনিয়ন%20প্রবাসী%20কল্যাণ%20সংস্থা%20সম্পর্কে%20জানতে%20চাই।" target="_blank" class="whatsapp-badge">
+                <i class="fa-brands fa-whatsapp"></i> WhatsApp: +880 1700-000000 (নম্বর বসান)
+            </a>
+            <a href="mailto:info@gourarang-expat.org">
+                <i class="fa-solid fa-envelope"></i> info@gourarang-expat.org (ইমেইল বসান)
+            </a>
+        </div>
+        <div class="top-bar-right">
+            <span><i class="fa-solid fa-location-dot"></i> ২ নং গৌরারং ইউনিয়ন, সুনামগঞ্জ সদর</span>
+        </div>
+    </div>
+
+    <!-- ================= HEADER & MENU ================= -->
+    <header>
+        <nav class="navbar">
+            <a href="#" class="logo">
+                <div class="logo-icon"><i class="fa-solid fa-globe"></i></div>
+                <div class="logo-text">
+                    <h1>২ নং গৌরারং ইউনিয়ন প্রবাসী কল্যাণ সংস্থা</h1>
+                    <span>ঐক্য • ভ্রাতৃত্ব • প্রবাসী কল্যাণ | সুনামগঞ্জ সদর</span>
+                </div>
+            </a>
+            <div class="menu-toggle" onclick="toggleMenu()"><i class="fa-solid fa-bars"></i></div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">হোম</a></li>
+                <li><a href="#finance">আয়-ব্যয় হিসাব</a></li>
+                <li><a href="#notice-board" class="nav-notice-btn"><i class="fa-solid fa-bullhorn"></i> নোটিশ বোর্ড</a></li>
+                <li><a href="#forms-section">সহায়তা ও নিবন্ধন</a></li>
+                <li><a href="#committee">উপদেষ্টা ও কমিটি</a></li>
+                <li><a href="#villages">গ্রামভিত্তিক সদস্য</a></li>
+                <li>
+                    <a href="https://docs.google.com/forms/d/e/এখানে_তোমার_সদস্য_নিবন্ধন_গুগল_ফর্মের_লিংক_বসাও/viewform" target="_blank" class="nav-btn">যুক্ত হন</a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- ================= HERO BANNER ================= -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <div class="hero-badge"><i class="fa-solid fa-shield-heart"></i> শুধুমাত্র ২ নং গৌরারং ইউনিয়নের প্রবাসীদের কল্যাণে নিবেদিত</div>
+            <h2>বিশ্বের যে প্রান্তেই থাকি, গৌরারং ইউনিয়নের প্রবাসীরা আমরা একই পরিবারের</h2>
+            <p>
+                গৌরারং ইউনিয়নের প্রতিটি গ্রামের প্রবাসীদের ঐক্যবদ্ধ প্ল্যাটফর্ম। প্রবাসফেরত অসহায় সদস্যদের ব্যবসা-বাণিজ্যে স্বাবলম্বী করা এবং প্রবাসী সদস্যদের জরুরি বিপদে পাশে দাঁড়ানোই আমাদের মূল লক্ষ্য।
+            </p>
+            <div class="hero-buttons">
+                <a href="https://docs.google.com/forms/d/e/এখানে_তোমার_সদস্য_নিবন্ধন_গুগল_ফর্মের_লিংক_বসাও/viewform" target="_blank" class="btn btn-primary">
+                    <i class="fa-solid fa-user-plus"></i> সংস্থায় যুক্ত হন (Google Form)
+                </a>
+                <a href="https://docs.google.com/forms/d/e/এখানে_তোমার_সহায়তা_আবেদনের_গুগল_ফর্মের_লিংক_বসাও/viewform" target="_blank" class="btn btn-outline">
+                    <i class="fa-solid fa-hand-holding-dollar"></i> সহায়তার জন্য আবেদন (Google Form)
+                </a>
+                <a href="#notice-board" class="btn" style="background: var(--accent); color: var(--white);">
+                    <i class="fa-solid fa-bullhorn"></i> জরুরি নোটিশ বোর্ড
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= বাৎসরিক আয়-ব্যয় ও মোট জমার কার্ড মেনু ================= -->
+    <section class="container" id="finance" style="padding-bottom: 30px;">
+        <div class="finance-grid">
+            <div class="finance-card">
+                <div class="finance-top">
+                    <span>বাৎসরিক মোট আয় (২০২৬)</span>
+                    <div class="finance-icon"><i class="fa-solid fa-arrow-trend-up"></i></div>
+                </div>
+                <div class="finance-amount">৳ ১২,৫০,০০০</div>
+                <div class="finance-note">সদস্যদের মাসিক চাঁদা ও প্রবাসী অনুদান থেকে প্রাপ্ত</div>
+            </div>
+
+            <div class="finance-card expense">
+                <div class="finance-top">
+                    <span>বাৎসরিক মোট ব্যয় (২০২৬)</span>
+                    <div class="finance-icon"><i class="fa-solid fa-arrow-trend-down"></i></div>
+                </div>
+                <div class="finance-amount">৳ ৪,৮০,০০০</div>
+                <div class="finance-note">প্রবাসফেরতদের ব্যবসা সহায়তা ও জরুরি চিকিৎসা অনুদান</div>
+            </div>
+
+            <div class="finance-card savings">
+                <div class="finance-top">
+                    <span>মোট জমাকৃত তহবিল</span>
+                    <div class="finance-icon"><i class="fa-solid fa-vault"></i></div>
+                </div>
+                <div class="finance-amount">৳ ৭,৭০,০০০</div>
+                <div class="finance-note">সংস্থার ব্যাংক হিসাবে সংরক্ষিত বর্তমান স্থিতি</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= জরুরি নোটিশ বোর্ড (Notice Board Section) ================= -->
+    <section class="container" id="notice-board" style="padding-top: 20px; padding-bottom: 40px;">
+        <div class="notice-board-wrapper">
+            <div class="notice-board-header">
+                <h3><i class="fa-solid fa-bullhorn"></i> সংস্থার অফিসিয়াল নোটিশ বোর্ড</h3>
+                <span class="notice-live-badge"><span class="pulse-dot"></span> সর্বশেষ আপডেট ও মিটিং বিজ্ঞপ্তি</span>
+            </div>
+            <div class="notice-list" id="noticeListContainer">
+                <!-- জাভাস্ক্রিপ্ট থেকে নোটিশগুলো এখানে লোড হবে -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= গুগল ফর্ম সেকশন ================= -->
+    <section class="container" id="forms-section" style="padding-top: 20px;">
+        <div class="section-header">
+            <h3>অনলাইন নিবন্ধন ও প্রবাসী সহায়তা আবেদন</h3>
+            <p>নিচের নির্ধারিত Google Form-এ ক্লিক করে সহজেই আপনার তথ্য জমা দিন</p>
+        </div>
+
+        <div class="forms-grid">
+            <div class="form-box">
+                <div>
+                    <h4><i class="fa-solid fa-id-card"></i> ১. সংস্থায় যুক্ত হন (সদস্য নিবন্ধন)</h4>
+                    <p>আপনি যদি ২ নং গৌরারং ইউনিয়নের যেকোনো গ্রামের স্থায়ী বাসিন্দা হন এবং বর্তমানে প্রবাসে অবস্থান করেন, তবে নিচের ফর্মটি পূরণ করে সদস্যপদ গ্রহণ করুন।</p>
+                    <ul>
+                        <li>নিজ গ্রামের নাম ও বর্তমান প্রবাসের দেশ উল্লেখ করতে হবে।</li>
+                        <li>সক্রিয় WhatsApp নম্বর প্রদান আবশ্যক।</li>
+                        <li>যাচাই-বাছাই শেষে আপনার নাম গ্রামভিত্তিক তালিকায় যুক্ত হবে।</li>
+                    </ul>
+                </div>
+                <a href="https://docs.google.com/forms/d/e/এখানে_তোমার_সদস্য_নিবন্ধন_গুগল_ফর্মের_লিংক_বসাও/viewform" target="_blank" class="btn btn-primary" style="justify-content: center;">
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i> সদস্য হতে ফর্মের লিংকে ক্লিক করুন
+                </a>
+            </div>
+
+            <div class="form-box" style="border-top: 4px solid var(--accent);">
+                <div>
+                    <h4><i class="fa-solid fa-handshake-angle"></i> ২. প্রবাসী কল্যাণ ও পুনর্বাসন সহায়তা আবেদন</h4>
+                    <p>এই তহবিলটি শুধুমাত্র সংস্থার প্রবাসী সদস্যদের জন্য। প্রবাস থেকে স্থায়ীভাবে ফিরে এসে ব্যবসা করতে চাইলে বা চরম বিপদে পড়লে আবেদন করুন।</p>
+                    <ul>
+                        <li><strong>প্রবাসফেরতদের ব্যবসা সহায়তা:</strong> দেশে ফিরে ক্ষুদ্র ব্যবসা বা কর্মসংস্থানের জন্য।</li>
+                        <li><strong>বিশেষ জরুরি অনুদান:</strong> প্রবাসে বা দেশে গুরুতর অসুস্থতা ও দুর্ঘটনায়।</li>
+                        <li>কমিটির যাচাই-বাছাই সাপেক্ষে সরাসরি সহায়তা প্রদান করা হয়।</li>
+                    </ul>
+                </div>
+                <a href="https://docs.google.com/forms/d/e/এখানে_তোমার_সহায়তা_আবেদনের_গুগল_ফর্মের_লিংক_বসাও/viewform" target="_blank" class="btn" style="background: var(--accent); color: white; justify-content: center;">
+                    <i class="fa-solid fa-file-signature"></i> সহায়তার জন্য ফর্মের লিংকে ক্লিক করুন
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= উপদেষ্টা মণ্ডলী ও কার্যকরী কমিটি ================= -->
+    <section class="container" id="committee">
+        <div class="section-header">
+            <h3>উপদেষ্টা মণ্ডলী ও কার্যকরী পরিষদ</h3>
+            <p>সংস্থার পরিচালনায় নিয়োজিত সম্মানিত উপদেষ্টা ও দায়িত্বশীলবৃন্দ (পরবর্তীতে নাম পরিবর্তনযোগ্য)</p>
+        </div>
+
+        <div class="tabs-nav">
+            <button class="tab-btn active" onclick="switchCommittee('executive', this)">কার্যকরী কমিটি (Executive)</button>
+            <button class="tab-btn" onclick="switchCommittee('advisors', this)">উপদেষ্টা মণ্ডলী (Advisory Board)</button>
+        </div>
+
+        <div class="committee-grid" id="committeeContainer"></div>
+    </section>
+
+    <!-- ================= গ্রামভিত্তিক প্রবাসী সদস্য তালিকা (প্রতিটি গ্রামে ৫০ জন করে) ================= -->
+    <section class="container" id="villages">
+        <div class="section-header">
+            <h3>গ্রামভিত্তিক প্রবাসী সদস্য তালিকা (২ নং গৌরারং ইউনিয়ন)</h3>
+            <p>গ্রামের নামে ক্লিক করুন অথবা সদস্যের নাম/দেশ লিখে সার্চ করুন</p>
+        </div>
+
+        <div class="village-controls">
+            <select id="villageSelect" class="village-select" onchange="filterByVillage(this.value)">
+                <option value="ALL">সকল গ্রাম দেখুন (মোট ২,২০০ জন সদস্য)</option>
+            </select>
+            <input type="text" id="memberSearch" class="search-input" placeholder="সদস্যের নাম, গ্রাম বা দেশের নাম লিখুন..." onkeyup="searchMembers()">
+        </div>
+
+        <!-- সব গ্রামের কুইক বাটন -->
+        <div class="village-pills" id="villagePills"></div>
+
+        <!-- নির্বাচিত গ্রামের সারসংক্ষেপ -->
+        <div class="village-summary-bar">
+            <strong id="selectedVillageTitle" style="color: var(--primary); font-size: 17px;">সকল গ্রামের সমন্বিত তালিকা</strong>
+            <span id="selectedVillageCount" style="background: var(--primary); color: white; padding: 4px 14px; border-radius: 20px; font-weight: 600;">মোট সদস্য: ২,২০০ জন</span>
+        </div>
+
+        <!-- সদস্যদের টেবিল -->
+        <div class="member-table-wrap">
+            <table>
+                <thead>
+                    <tr>
+                        <th>সদস্য আইডি</th>
+                        <th>সদস্যের নাম</th>
+                        <th>গ্রামের নাম</th>
+                        <th>প্রবাসের দেশ</th>
+                        <th>অবস্থা</th>
+                    </tr>
+                </thead>
+                <tbody id="memberTableBody"></tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- ================= FOOTER & CONTACT ================= -->
+    <footer id="contact">
+        <div class="footer-grid">
+            <div>
+                <h4>২ নং গৌরারং ইউনিয়ন প্রবাসী কল্যাণ সংস্থা</h4>
+                <p style="font-size: 14px; line-height: 1.7;">
+                    সুনামগঞ্জ সদর উপজেলার ২ নং গৌরারং ইউনিয়নের সকল প্রবাসীদের একটি অরাজনৈতিক, সামাজিক ও কল্যাণমূলক সংগঠন। প্রবাসীদের বিপদে-আপদে এবং প্রবাসফেরতদের স্বাবলম্বী করতে আমরা ঐক্যবদ্ধ।
+                </p>
+            </div>
+            <div>
+                <h4>গুরুত্বপূর্ণ লিংক</h4>
+                <a href="#notice-board">সংস্থার নোটিশ বোর্ড</a>
+                <a href="#finance">বাৎসরিক আয়-ব্যয়ের হিসাব</a>
+                <a href="#committee">উপদেষ্টা মণ্ডলী ও কার্যকরী কমিটি</a>
+                <a href="#villages">গ্রামভিত্তিক সদস্য তালিকা</a>
+                <a href="https://docs.google.com/forms/d/e/এখানে_তোমার_সদস্য_নিবন্ধন_গুগল_ফর্মের_লিংক_বসাও/viewform" target="_blank">নতুন সদস্য নিবন্ধন ফর্ম</a>
+            </div>
+            <div>
+                <h4>সরাসরি যোগাযোগ (২৪/৭ হেল্পলাইন)</h4>
+                <a href="https://wa.me/8801700000000" target="_blank"><i class="fa-brands fa-whatsapp"></i> WhatsApp: +880 1700-000000</a>
+                <a href="mailto:info@gourarang-expat.org"><i class="fa-solid fa-envelope"></i> info@gourarang-expat.org</a>
+                <p style="font-size: 14px; margin-top: 8px;"><i class="fa-solid fa-location-dot"></i> কার্যালয়: গৌরারং বাজার, সুনামগঞ্জ সদর, সুনামগঞ্জ।</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            &copy; ২০২৬ সর্বস্বত্ব সংরক্ষিত — ২ নং গৌরারং ইউনিয়ন প্রবাসী কল্যাণ সংস্থা, সুনামগঞ্জ।
+        </div>
+    </footer>
+
+    <!-- ফ্লোটিং হোয়াটসঅ্যাপ বাটন -->
+    <a href="https://wa.me/8801700000000?text=আসসালামু%20আলাইকুম,%20আমি%20গৌরারং%20ইউনিয়ন%20প্রবাসী%20কল্যাণ%20সংস্থার%20সাথে%20যোগাযোগ%20করতে%20চাই।" target="_blank" class="floating-wa" title="WhatsApp-এ মেসেজ দিন">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <!-- ================= JAVASCRIPT DATA & LOGIC ================= -->
+    <script>
+        // ১. পপআপ ও মোবাইল মেনু কন্ট্রোল
+        function closePopup() {
+            document.getElementById('welcomePopup').style.display = 'none';
+        }
+        function toggleMenu() {
+            document.getElementById('navLinks').classList.toggle('show');
+        }
+
+        // ২. নোটিশ বোর্ডের তথ্য (এখান থেকে সহজেই নতুন নোটিশ যোগ বা পরিবর্তন করা যাবে)
+        const noticesData = [
+            {
+                day: "২০",
+                month: "ডিসেম্বর ২০২৬",
+                type: "meeting", // urgent = লাল, meeting = হলুদ, general = সবুজ
+                tag: "জরুরি অনলাইন মিটিং",
+                title: "কার্যকরী পরিষদ ও সকল প্রবাসী সদস্যদের জরুরি সাধারণ সভা আহ্বান",
+                summary: "আগামী শুক্রবার বাংলাদেশ সময় রাত ৯:০০ ঘটিকায় Zoom ও WhatsApp-এ সংস্থার বাৎসরিক পরিকল্পনা ও তহবিল নিয়ে জরুরি সভা অনুষ্ঠিত হবে।",
+                fullDetails: "আসসালামু আলাইকুম,\n\n২ নং গৌরারং ইউনিয়ন প্রবাসী কল্যাণ সংস্থার সকল সম্মানিত উপদেষ্টা, কার্যকরী পরিষদের সদস্য এবং সাধারণ প্রবাসী সদস্যদের অবগতির জন্য জানানো যাচ্ছে যে, আগামী শুক্রবার বাংলাদেশ সময় রাত ৯:০০ ঘটিকায় (কাতার/সৌদি সময় সন্ধ্যা ৬:০০ ঘটিকায়) এক জরুরি অনলাইন সাধারণ সভা অনুষ্ঠিত হবে।\n\nআলোচ্য বিষয়সমূহ:\n১. ২০২৬ সালের আয়-ব্যয়ের হিসাব পর্যালোচনা।\n২. প্রবাসফেরত ৩ জন অসহায় সদস্যকে ব্যবসা সহায়তা প্রদান প্রসঙ্গ।\n৩. প্রতিটি গ্রামের সদস্য তালিকা চূড়ান্তকরণ।\n\nসকলকে যথাসময়ে মিটিংয়ে উপস্থিত থাকার জন্য বিশেষভাবে অনুরোধ করা হলো।"
+            },
+            {
+                day: "১৫",
+                month: "ডিসেম্বর ২০২৬",
+                type: "urgent",
+                tag: "জরুরি বিজ্ঞপ্তি",
+                title: "গ্রামভিত্তিক প্রবাসী সদস্যদের তথ্য হালনাগাদ ও নিবন্ধন সংক্রান্ত",
+                summary: "২ নং গৌরারং ইউনিয়নের ৪৪টি গ্রামের যেসকল প্রবাসী ভাই এখনো নিবন্ধন করেননি, তাদের দ্রুত Google Form পূরণ করার অনুরোধ জানানো হচ্ছে।",
+                fullDetails: "সম্মানিত প্রবাসী ভাইয়েরা,\n\nআমাদের ইউনিয়নের প্রতিটি গ্রামের প্রবাসীদের সঠিক তথ্য সংরক্ষণের লক্ষ্যে গ্রামভিত্তিক ডিজিটাল ডাটাবেজ তৈরি করা হচ্ছে। আপনার গ্রামের তালিকায় আপনার নাম যুক্ত করতে ওয়েবসাইটের 'সংস্থায় যুক্ত হন' বাটনে ক্লিক করে গুগল ফর্মটি পূরণ করুন। ইতিমধ্যে যারা ফর্ম পূরণ করেছেন, যাচাই-বাছাই শেষে তাদের নাম নিজ নিজ গ্রামের তালিকায় যুক্ত করা হচ্ছে।"
+            },
+            {
+                day: "০৫",
+                month: "ডিসেম্বর ২০২৬",
+                type: "general",
+                tag: "কল্যাণ তহবিল আপডেট",
+                title: "প্রবাসফেরত সদস্যদের ক্ষুদ্র ব্যবসা পুনর্বাসন সহায়তা আবেদন গ্রহণ",
+                summary: "প্রবাস থেকে স্থায়ীভাবে দেশে ফিরে আসা অসহায় সদস্যদের স্বাবলম্বী করার লক্ষ্যে আর্থিক সহায়তার আবেদন গ্রহণ চলছে।",
+                fullDetails: "২ নং গৌরারং ইউনিয়ন প্রবাসী কল্যাণ সংস্থার মূল লক্ষ্য হলো বিপদগ্রস্ত ও প্রবাসফেরত ভাইদের পাশে দাঁড়ানো। সংস্থার যেসকল সদস্য অসুস্থতা বা দুর্ঘটনার কারণে প্রবাস থেকে স্থায়ীভাবে দেশে ফিরে এসেছেন এবং ক্ষুদ্র ব্যবসা শুরু করতে চান, তারা 'সহায়তার জন্য আবেদন' ফর্মের মাধ্যমে আবেদন করতে পারবেন।"
+            }
+        ];
+
+        function renderNotices() {
+            const container = document.getElementById('noticeListContainer');
+            container.innerHTML = noticesData.map((notice, index) => `
+                <div class="notice-item ${notice.type}">
+                    <div class="notice-left">
+                        <div class="notice-date-box">
+                            <span class="day">${notice.day}</span>
+                            <span class="month">${notice.month}</span>
+                        </div>
+                        <div class="notice-info">
+                            <span class="notice-tag">${notice.tag}</span>
+                            <h4>${notice.title}</h4>
+                            <p>${notice.summary}</p>
+                        </div>
+                    </div>
+                    <button class="notice-read-btn" onclick="openNoticeModal(${index})">
+                        <i class="fa-solid fa-eye"></i> বিস্তারিত দেখুন
+                    </button>
+                </div>
+            `).join('');
+        }
+
+        function openNoticeModal(index) {
+            const notice = noticesData[index];
+            document.getElementById('modalNoticeTag').textContent = notice.tag;
+            document.getElementById('modalNoticeTitle').textContent = notice.title;
+            document.getElementById('modalNoticeDate').textContent = `প্রকাশের তারিখ: ${notice.day} ${notice.month}`;
+            document.getElementById('modalNoticeBody').textContent = notice.fullDetails;
+            document.getElementById('noticeDetailModal').style.display = 'flex';
+        }
+
+        function closeNoticeModal() {
+            document.getElementById('noticeDetailModal').style.display = 'none';
+        }
+
+        // ৩. কার্যকরী কমিটি ও উপদেষ্টা মণ্ডলীর তালিকা (পরবর্তীতে আসল নাম বসিয়ে দেওয়া হবে)
+        const committeeData = {
+            executive: [
+                { role: "সভাপতি", name: "আলহাজ্ব মুনতাসির মাহবুব চৌধুরী", village: "গৌরারং", country: "যুক্তরাজ্য (UK)" },
+                { role: "সিনিয়র সহ-সভাপতি", name: "শাহরিয়ার তানভীর আহমেদ", village: "লালপুর", country: "সৌদি আরব" },
+                { role: "সহ-সভাপতি", name: "মুহাম্মদ জুলফিকার হায়দার", village: "অচিন্তপুর", country: "সংযুক্ত আরব আমিরাত" },
+                { role: "সহ-সভাপতি", name: "কামরুল হাসান চৌধুরী", village: "টুকেরগাঁও", country: "কাতার" },
+                { role: "সাধারণ সম্পাদক", name: "তৌফিকুল ইসলাম তালুকদার", village: "জগাইরগাঁও", country: "সৌদি আরব" },
+                { role: "যুগ্ম সাধারণ সম্পাদক", name: "নাফিস ইমতিয়াজ ভুঁইয়া", village: "নোয়াগাঁও", country: "কুয়েত" },
+                { role: "সাংগঠনিক সম্পাদক", name: "সাজিদুর রহমান পলাশ", village: "কামারটুক", country: "ওমান" },
+                { role: "সহ-সাংগঠনিক সম্পাদক", name: "মাহফুজুর রহমান রনি", village: "উজান শাফেলা", country: "বাহরাইন" },
+                { role: "অর্থ সম্পাদক (কোষাধ্যক্ষ)", name: "আব্দুল্লাহ আল মামুন সিদ্দিকী", village: "নিয়ামতপুর", country: "যুক্তরাষ্ট্র (USA)" },
+                { role: "প্রচার ও প্রকাশনা সম্পাদক", name: "রাশেদুল হাসান সোহাগ", village: "কান্দিগাঁও", country: "মালয়েশিয়া" },
+                { role: "দপ্তর সম্পাদক", name: "তানজিমুল হক ফাহাদ", village: "হুসেনপুর", country: "ইতালি" },
+                { role: "প্রবাসী কল্যাণ ও পুনর্বাসন সম্পাদক", name: "ইফতেখার আলম জনি", village: "সোনাপুর", country: "ফ্রান্স" }
+            ],
+            advisors: [
+                { role: "প্রধান উপদেষ্টা", name: "আলহাজ্ব শামসুল আরেফিন তালুকদার", village: "গৌরারং", country: "যুক্তরাজ্য (UK)" },
+                { role: "সিনিয়র উপদেষ্টা", name: "ড. মিজানুর রহমান চৌধুরী", village: "পুরান লক্ষণশ্রী", country: "যুক্তরাষ্ট্র (USA)" },
+                { role: "উপদেষ্টা", name: "হাজী ফজলুল করিম পাটোয়ারী", village: "বাদুরপুর", country: "সৌদি আরব" },
+                { role: "উপদেষ্টা", name: "মোঃ দেলোয়ার হোসেন মজুমদার", village: "বড়ঘাট-১", country: "কানাডা" },
+                { role: "উপদেষ্টা", name: "আলহাজ্ব বোরহান উদ্দিন খান", village: "হরীনগর", country: "সংযুক্ত আরব আমিরাত" },
+                { role: "উপদেষ্টা", name: "প্রকৌশলী ফারুক আহমেদ", village: "ভাটি শাফেলা", country: "কাতার" },
+                { role: "উপদেষ্টা", name: "মোঃ আনোয়ারুল হক ভুঁইয়া", village: "জগন্নাথপুর", country: "স্পেন" },
+                { role: "উপদেষ্টা", name: "হাজী নূরুল ইসলাম সরকার", village: "রাধানগর", country: "সৌদি আরব" }
+            ]
+        };
+
+        function switchCommittee(type, btn) {
+            document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+            btn.classList.add('active');
+            renderCommittee(type);
+        }
+
+        function renderCommittee(type) {
+            const container = document.getElementById('committeeContainer');
+            container.innerHTML = committeeData[type].map(person => `
+                <div class="person-card">
+                    <div class="avatar">${person.name.charAt(0)}</div>
+                    <span class="role-badge">${person.role}</span>
+                    <h5>${person.name}</h5>
+                    <div class="person-meta">
+                        <i class="fa-solid fa-house"></i> গ্রাম: ${person.village}<br>
+                        <i class="fa-solid fa-plane"></i> প্রবাস: ${person.country}
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        // ৪. গৌরারং ইউনিয়নের গ্রামসমূহ
+        const villagesList = [
+            "লালপুর", "সাক্তারপাড়", "বাদুরপুর", "সোনাপুর",
+            "অচিন্তপুর", "চাঁনপুর", "বৈটাখালী", "গোবিন্দপুর", "রাধানগর",
+            "জগাইরগাঁও", "বড়ঘাট-১", "কুতুবপুর", "পুরান লক্ষণশ্রী", "আদর্শগ্রাম",
+            "টুকেরগাঁও", "ইনাতনগর", "মনমতেরচর", "হুসেনপুর", "হাসনাবাদ",
+            "কামারটুক", "অমৃতশ্রী", "উমেদশ্রী", "হরীনগর", "বেরীগাঁও",
+            "গৌরারং", "কান্দিগাঁও", "উপেন্দ্রনগর", "পুরানগাঁও", "নিধিরচর",
+            "নোয়াগাঁও", "নলুয়ারপাড়", "বেড়াজালি", "ডুলপুশি", "ইছবপুর", "বড়ঘাট-২",
+            "উজান শাফেলা", "ভাটি শাফেলা", "রাঙ্গামাটিয়া", "ধামপাড়া", "সেনপাড়া",
+            "নিয়ামতপুর", "জগন্নাথপুর", "ইচ্ছারচর", "আহমদাবাদ"
+        ];
+
+        const firstNames = [
+            "তানভীর", "মাহমুদুল", "রায়হান", "জুবায়ের", "সাকিবুল", "নাজমুল", "আশরাফুল", "তারিকুল", "মেহেদী", "সাইফুল",
+            "ফয়সাল", "ইমরান", "শরিফুল", "মনিরুল", "জাহিদুল", "আরিফুল", "মোস্তাফিজ", "হাবিবুর", "মাসুদুর", "সোহেল",
+            "কামরুজ্জামান", "আতিকুর", "রফিকুল", "শফিকুল", "মাইনুল", "বদরুল", "খায়রুল", "নজরুল", "আমিনুল", "রাকিবুল",
+            "মুনতাসির", "শাহরিয়ার", "জুলফিকার", "তৌফিকুল", "নাফিস", "সাজিদুর", "মাহফুজুর", "রাশেদুল", "তানজিমুল", "ইফতেখার",
+            "আশিকুর", "নাসির", "ওবায়দুল", "হুমায়ুন", "কবির", "রেজাউল", "মোশাররফ", "শাহাদাত", "আনোয়ার", "দেলোয়ার"
+        ];
+
+        const lastNames = [
+            "হাসান চৌধুরী", "ইসলাম তালুকদার", "আহমেদ ভুঁইয়া", "রহমান খান", "হোসেন সরকার",
+            "উদ্দিন পাটোয়ারী", "আলম সিদ্দিকী", "করিম মজুমদার", "হক ফকির", "মাহবুব",
+            "কবির লস্কর", "আলী মৃধা", "জামান শিকদার", "তালুকদার", "চৌধুরী"
+        ];
+
+        const countries = [
+            "সৌদি আরব", "সংযুক্ত আরব আমিরাত", "কাতার", "কুয়েত", "ওমান",
+            "বাহরাইন", "যুক্তরাজ্য (UK)", "যুক্তরাষ্ট্র (USA)", "ইতালি", "ফ্রান্স",
+            "মালয়েশিয়া", "সিঙ্গাপুর", "কানাডা", "স্পেন"
+        ];
+
+        const deletedMembers = [];
+        const customMembers = {};
+
+        let allMembers = [];
+        let idCounter = 1001;
+
+        villagesList.forEach((village, vIndex) => {
+            for (let i = 0; i < 50; i++) {
+                const memberId = `GR-${idCounter++}`;
+                if (deletedMembers.includes(memberId)) continue;
+
+                const fName = firstNames[(i + vIndex) % firstNames.length];
+                const lName = lastNames[(Math.floor(i / 5) + vIndex + i) % lastNames.length];
+                const country = countries[(vIndex + i * 3) % countries.length];
+
+                let memberObj = {
+                    id: memberId,
+                    name: `মোঃ ${fName} ${lName}`,
+                    village: village,
+                    country: country
+                };
+
+                if (customMembers[memberId]) {
+                    memberObj.name = customMembers[memberId].name || memberObj.name;
+                    memberObj.country = customMembers[memberId].country || memberObj.country;
+                }
+
+                allMembers.push(memberObj);
+            }
+        });
+
+        let currentVillage = "ALL";
+
+        function initVillages() {
+            const select = document.getElementById('villageSelect');
+            const pillsContainer = document.getElementById('villagePills');
+
+            select.innerHTML = `<option value="ALL">সকল গ্রাম দেখুন (মোট ${allMembers.length} জন সদস্য)</option>`;
+            let pillsHTML = `<button class="village-pill active" onclick="filterByVillage('ALL', this)">সকল গ্রাম (${allMembers.length})</button>`;
+
+            villagesList.forEach(village => {
+                const count = allMembers.filter(m => m.village === village).length;
+                select.innerHTML += `<option value="${village}">${village} (${count} জন)</option>`;
+                pillsHTML += `<button class="village-pill" onclick="filterByVillage('${village}', this)">${village} (${count})</button>`;
+            });
+
+            pillsContainer.innerHTML = pillsHTML;
+            renderMembers(allMembers);
+        }
+
+        function filterByVillage(village, pillElement) {
+            currentVillage = village;
+            document.getElementById('villageSelect').value = village;
+
+            document.querySelectorAll('.village-pill').forEach(p => p.classList.remove('active'));
+            if (pillElement) {
+                pillElement.classList.add('active');
+            } else {
+                document.querySelectorAll('.village-pill').forEach(p => {
+                    if (p.textContent.startsWith(village) || (village === 'ALL' && p.textContent.startsWith('সকল গ্রাম'))) {
+                        p.classList.add('active');
+                    }
+                });
+            }
+            searchMembers();
+        }
+
+        function searchMembers() {
+            const query = document.getElementById('memberSearch').value.toLowerCase();
+            let filtered = allMembers;
+
+            if (currentVillage !== "ALL") {
+                filtered = filtered.filter(m => m.village === currentVillage);
+            }
+
+            if (query) {
+                filtered = filtered.filter(m =>
+                    m.name.toLowerCase().includes(query) ||
+                    m.village.toLowerCase().includes(query) ||
+                    m.country.toLowerCase().includes(query) ||
+                    m.id.toLowerCase().includes(query)
+                );
+            }
+
+            document.getElementById('selectedVillageTitle').textContent =
+                currentVillage === "ALL" ? "সকল গ্রামের সমন্বিত তালিকা" : `${currentVillage} গ্রামের প্রবাসী সদস্য তালিকা`;
+            document.getElementById('selectedVillageCount').textContent = `মোট সদস্য: ${filtered.length} জন`;
+
+            renderMembers(filtered);
+        }
+
+        function renderMembers(list) {
+            const tbody = document.getElementById('memberTableBody');
+            if (list.length === 0) {
+                tbody.innerHTML = `<tr><td colspan="5" style="text-align:center; padding:25px;">কোনো সদস্য খুঁজে পাওয়া যায়নি</td></tr>`;
+                return;
+            }
+            tbody.innerHTML = list.map(m => `
+                <tr>
+                    <td><strong>${m.id}</strong></td>
+                    <td>${m.name}</td>
+                    <td>${m.village}</td>
+                    <td><i class="fa-solid fa-earth-asia" style="color:var(--primary);"></i> ${m.country}</td>
+                    <td><span style="background:#dcfce7; color:#166534; padding:3px 10px; border-radius:12px; font-size:13px; font-weight:600;">সক্রিয় প্রবাসী</span></td>
+                </tr>
+            `).join('');
+        }
+
+        // পেজ লোড হলে সব রেন্ডার হবে
+        renderNotices();
+        renderCommittee('executive');
+        initVillages();
+    </script>
+</body>
+</html>
